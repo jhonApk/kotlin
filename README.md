@@ -86,7 +86,7 @@ Repositório dedicado aos meus estudos práticos no curso **Kotlin e Spring do Z
 - [x] **17.** Estrutura de Decisão - When
 - [x] **18.** Null Safety
 - [x] **19.** Null Safety - Parte 2
-- [ ] **20.** Collections *(Em andamento)*
+- [x] **20.** Collections *(Em andamento)*
 - [ ] **21.** Companion Object
 
 ### 2. Construindo API REST
