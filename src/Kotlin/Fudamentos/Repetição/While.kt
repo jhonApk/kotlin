@@ -1,4 +1,4 @@
-package Fudamentos.Repetição
+package Kotlin.Fudamentos.Repetição
 
 fun main() {
     whileMenorQue20()

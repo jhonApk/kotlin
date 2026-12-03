@@ -1,4 +1,4 @@
-package Fudamentos.NullSafety
+package Kotlin.Fudamentos.NullSafety
 
 fun main() {
     elvisOperator2()
@@ -20,4 +20,16 @@ fun elvisOperator2(){
 
     println(tamnhoNome)
 
+}
+
+
+fun testeElvis(){
+    val idade = 19
+    val isAproved = "Entrada Liberada"
+    val notAproved = "Entrada não autorizada"
+
+
+    if (idade >= 18){
+        
+    }
 }

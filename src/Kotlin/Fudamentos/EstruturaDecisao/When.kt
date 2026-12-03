@@ -1,6 +1,4 @@
-package Fudamentos.EstruturaDecisao
-
-import java.awt.print.Printable
+package Kotlin.Fudamentos.EstruturaDecisao
 
 fun main() {
     when01()

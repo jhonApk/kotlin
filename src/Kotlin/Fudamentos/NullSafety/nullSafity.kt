@@ -1,4 +1,4 @@
-package Fudamentos.NullSafety23
+package Kotlin.Fudamentos.NullSafety23
 
 fun main() {
     var nome = "Marcos"
