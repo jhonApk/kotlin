@@ -1,7 +1,4 @@
-package Fudamentos.Repetição
-
-import Fudamentos.NullSafety23.saudarCliente
-import kotlin.concurrent.thread
+package Kotlin.Fudamentos.Repetição
 
 fun main() {
     percorreLista()

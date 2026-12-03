@@ -1,4 +1,4 @@
-package Fudamentos.EstruturaDecisao
+package Kotlin.Fudamentos.EstruturaDecisao
 
 fun main() {
     resultadoNota(6.0)

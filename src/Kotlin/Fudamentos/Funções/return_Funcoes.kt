@@ -1,4 +1,4 @@
-package Fudamentos.Funções
+package Kotlin.Fudamentos.Funções
 //Função com retorno multiplo
 fun main() {
     println(retornaNumeroPorExtenso(40))

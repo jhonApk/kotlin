@@ -1,4 +1,4 @@
-package Fudamentos.ControleDeFluxo
+package Kotlin.Fudamentos.ControleDeFluxo
 
 fun main() {
     whenSemArgumento()
